@@ -20,7 +20,7 @@ At the end of installation specify “Database tests connection” for tests.
 
 ### Notice!
 
-Protocol must be specified In in “Domain” field. This field helps to the system test all Lucent funtionality.
+Protocol must be specified in “Domain” field. This field helps to the system test all Lucent funtionality.
 
 After that, review whole specified information and click on the button “install now” to finish installation.
 

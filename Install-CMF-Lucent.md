@@ -1,8 +1,7 @@
 ## Install CMF Lucent
 Install CMF Lucent is quite simple. First of all make sure that your server satisfies all requirements:
-1. PHP 5.6+
-
-2. DB MySQL
+* PHP 5.6+
+* DB MySQL
 
 After deploy CMF Lucent you can start install it.
 **First step** - think about how your project will be called and type it in > Project Name field. Then select language. Right now the system CMF Lucent maintain only two languages - **English and Russian**
@@ -10,10 +9,9 @@ After deploy CMF Lucent you can start install it.
 Notice!
 
 `Before install the system, make sure, all configuration files were deleted:`
+
 `app/config/database.json`
-
 `app/config/main.json`
-
 `app/config/tests.json`
 
 After that as second step fill all user information in “User” part. With this data you can sign in as admin.

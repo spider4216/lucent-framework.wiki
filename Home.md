@@ -1,5 +1,5 @@
 Welcome to the lucent-framework wiki!
 
-## How To
+## User Guide
 
 [Install CMF Lucent](#)

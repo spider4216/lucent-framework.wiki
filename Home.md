@@ -5,5 +5,5 @@ Welcome to the lucent-framework wiki!
 [Install CMF Lucent](/spider4216/lucent-framework/wiki/Install-CMF-Lucent)
 
 ## Development Guide
-### Controller
+#### Controller
 [Controllers and Actions](/spider4216/lucent-framework/wiki/Install-CMF-Lucent)

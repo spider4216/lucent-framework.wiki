@@ -9,3 +9,5 @@ Welcome to the lucent-framework wiki!
 [Controllers and Actions](/spider4216/lucent-framework/wiki/Controllers-and-Actions)
 
 [Permissions of controller](/spider4216/lucent-framework/wiki/Permissions-of-controller)
+
+[Breadcrumbs](/spider4216/lucent-framework/wiki/Breadcrumbs)

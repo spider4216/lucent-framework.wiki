@@ -7,4 +7,5 @@ Welcome to the lucent-framework wiki!
 ## Development Guide
 #### Controller
 [Controllers and Actions](/spider4216/lucent-framework/wiki/Controllers-and-Actions)
+
 [Permissions of controller](/spider4216/lucent-framework/wiki/Permissions-of-controller)

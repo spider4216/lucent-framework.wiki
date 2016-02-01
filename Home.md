@@ -12,4 +12,4 @@ Welcome to the lucent-framework wiki!
 
 [Breadcrumbs](/spider4216/lucent-framework/wiki/Breadcrumbs)
 
-[Breadcrumbs](/spider4216/lucent-framework/wiki/Display-view-in-Controller)
+[Display view in controller](/spider4216/lucent-framework/wiki/Display-view-in-Controller)

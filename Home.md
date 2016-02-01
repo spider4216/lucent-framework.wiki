@@ -11,3 +11,5 @@ Welcome to the lucent-framework wiki!
 [Permissions of controller](/spider4216/lucent-framework/wiki/Permissions-of-controller)
 
 [Breadcrumbs](/spider4216/lucent-framework/wiki/Breadcrumbs)
+
+[Breadcrumbs](/spider4216/lucent-framework/wiki/Display-view-in-Controller)

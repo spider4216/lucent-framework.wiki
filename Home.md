@@ -16,3 +16,5 @@ Welcome to the lucent-framework wiki!
 
 #### Modules
 [Creating module](/spider4216/lucent-framework/wiki/Creating-module)
+
+[Assets in module](/spider4216/lucent-framework/wiki/Assets-in-module)
